@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bubble Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 class="name">Bubble Game</h1>
+    <div class="main">
+        
+        <div class="panel">
+            <div class="ptop">
+                <div class="elem">
+                    <h1>Hit</h1>
+                    <div class="box" id="hit">0</div>
+                </div>
+                <div class="elem">
+                    <h1>Timer</h1>
+                    <div class="box" id="time">60</div>
+                </div>
+                <div class="elem">
+                    <h1>Score</h1>
+                    <div class="box" id="score">0</div>
+                </div>
+            </div>
+
+            
+
+            <div class="reset">
+            <h1 id="over"></h1>
+            <button id="btn">Restart</button>
+            </div>
+
+            <div class="pbtm">
+                
+                <div class="bubble"></div>
+                
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="script.js"></script>
+</body>
+</html>
